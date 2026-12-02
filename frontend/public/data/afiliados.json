@@ -1,50 +1,50 @@
 [
   {
     "afp": "Sistema",
-    "afiliados": 12208155,
-    "fecha": "2026-08-01",
+    "afiliados": 12224275,
+    "fecha": "2026-09-01",
     "market_share_pct": null
   },
   {
     "afp": "Capital",
-    "afiliados": 1399662,
-    "fecha": "2026-08-01",
-    "market_share_pct": 11.46
+    "afiliados": 1397641,
+    "fecha": "2026-09-01",
+    "market_share_pct": 11.43
   },
   {
     "afp": "Cuprum",
-    "afiliados": 550522,
-    "fecha": "2026-08-01",
+    "afiliados": 551176,
+    "fecha": "2026-09-01",
     "market_share_pct": 4.51
   },
   {
     "afp": "Habitat",
-    "afiliados": 1687430,
-    "fecha": "2026-08-01",
-    "market_share_pct": 13.82
+    "afiliados": 1681796,
+    "fecha": "2026-09-01",
+    "market_share_pct": 13.76
   },
   {
     "afp": "Modelo",
-    "afiliados": 2780785,
-    "fecha": "2026-08-01",
-    "market_share_pct": 22.78
+    "afiliados": 2779302,
+    "fecha": "2026-09-01",
+    "market_share_pct": 22.74
   },
   {
     "afp": "PlanVital",
-    "afiliados": 1585911,
-    "fecha": "2026-08-01",
-    "market_share_pct": 12.99
+    "afiliados": 1584373,
+    "fecha": "2026-09-01",
+    "market_share_pct": 12.96
   },
   {
     "afp": "Provida",
-    "afiliados": 2475709,
-    "fecha": "2026-08-01",
-    "market_share_pct": 20.28
+    "afiliados": 2467017,
+    "fecha": "2026-09-01",
+    "market_share_pct": 20.18
   },
   {
     "afp": "Uno",
-    "afiliados": 1728136,
-    "fecha": "2026-08-01",
-    "market_share_pct": 14.16
+    "afiliados": 1762970,
+    "fecha": "2026-09-01",
+    "market_share_pct": 14.42
   }
 ]
